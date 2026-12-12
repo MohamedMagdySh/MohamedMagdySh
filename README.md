@@ -1,10 +1,9 @@
 <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" alt="Developer at work" width="240">
 
 <h1 align="center">Hi 👋, I'm Mohamed Magdy</h1>
-<h3 align="center">AI Engineer | Data Analyst | Odoo Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=440&lines=Building+AI+chatbots+with+RAG;Turning+data+into+dashboards;Developing+Odoo+solutions" alt="Building AI chatbots with RAG, turning data into dashboards, developing Odoo solutions">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=440&lines=AI+Engineer;Data+Analyst;Odoo+Developer" alt="AI Engineer | Data Analyst | Odoo Developer">
 </p>
 
 <br clear="right">
@@ -49,7 +48,7 @@
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-005FAD?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![ORM](https://img.shields.io/badge/ORM-714B67?style=for-the-badge)
 
 **Workflow**
 
