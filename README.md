@@ -24,6 +24,11 @@
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_AI_+_RAG-8E75B2?style=for-the-badge)
+
 **Data Analysis**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
@@ -44,6 +49,13 @@
 
 ## 📂 Projects & Highlights
 
-- 🦠 [**COVID-19 Analysis**](https://github.com/MohamedMagdySh/Power-BI-Projects/tree/main/Analysis%20Covid%2019): worldwide cases and deaths by country and continent
-- 👥 [**Employees Analysis**](https://github.com/MohamedMagdySh/Power-BI-Projects/tree/main/Analysis%20Employees%20Company): workforce distribution, salaries, hiring and leaves
-- 🏥 [**Hospital ER Analysis**](https://github.com/MohamedMagdySh/Power-BI-Projects/tree/main/Analysis%20Patients%20Hospital): patient visits, wait times and satisfaction
+### 🤖 AI & Machine Learning
+
+- 💬 [**Patient Chatbot**](https://github.com/MohamedMagdySh/Patient_Chatbot): medical triage chatbot using Gemini AI and RAG, supporting Arabic, English and mixed input
+- 🧾 [**Medical Report OCR**](https://github.com/MohamedMagdySh/medical-report-ocr): reads CBC reports with OCR, predicts potential conditions and generates a structured analysis
+- 🩺 [**Doctor Recommendation Service**](https://github.com/MohamedMagdySh/Doctor-Recommendation-Service): FastAPI service that ranks doctors by multiple factors and explains each recommendation
+- ⚙️ [**ML User-Friendly**](https://github.com/MohamedMagdySh/ML-user-friendly): no-code Streamlit app for classification, regression and clustering ([live demo](https://ml-user-friendly-ryz9crwlrb2crm6mcsbi6d.streamlit.app/))
+
+### 📊 Data Analysis
+
+- 📈 [**Power BI Projects**](https://github.com/MohamedMagdySh/Power-BI-Projects): dashboards on COVID-19, company employees and hospital emergency room data
