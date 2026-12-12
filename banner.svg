@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Mohamed Magdy, AI Engineer, Data Analyst, Odoo Developer">
+<style>
+text{font-family:Segoe UI,Helvetica,Arial,sans-serif;fill:#fff}
+.l{stroke:#5eead4;stroke-width:2;opacity:.45;stroke-dasharray:6 8;animation:f 2s linear infinite}
+.n{fill:#5eead4;animation:p 3s ease-in-out infinite}
+.b{fill:#a78bfa;transform-origin:0 250px;animation:g 3s ease-in-out infinite alternate}
+@keyframes f{to{stroke-dashoffset:-28}}
+@keyframes p{50%{opacity:.35}}
+@keyframes g{from{transform:scaleY(.6)}}
+</style>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#312e81"/></linearGradient></defs>
+<rect width="1200" height="320" rx="20" fill="url(#g)"/>
+<text x="60" y="105" font-size="54" font-weight="700">Mohamed Magdy</text>
+<text x="62" y="165" font-size="28">AI Engineer</text>
+<text x="62" y="208" font-size="28">Data Analyst</text>
+<text x="62" y="251" font-size="28">Odoo Developer</text>
+<path class="l" fill="none" d="M720 90L820 60M720 90L820 160M720 230L820 160M720 230L820 260M820 60L920 160M820 160L920 160M820 260L920 160"/>
+<g class="n"><circle cx="720" cy="90" r="12"/><circle cx="720" cy="230" r="12"/><circle cx="820" cy="60" r="12"/><circle cx="820" cy="160" r="12"/><circle cx="820" cy="260" r="12"/><circle cx="920" cy="160" r="18"/></g>
+<g class="b"><rect x="980" y="180" width="34" height="70" rx="5"/><rect x="1028" y="140" width="34" height="110" rx="5"/><rect x="1076" y="90" width="34" height="160" rx="5"/></g>
+</svg>
